@@ -327,7 +327,7 @@ The `skip` arguments controls which visit values should not be displayed. For in
 run(cfbt01, proc_data, dataset = "advs", skip = list(CHG = c("SCREENING", "BASELINE")))
 ```
 
-### **3. Absolute Value by Visit**
+#### **3. Absolute Value by Visit**
 
 To display only the absolute value, specify `summaryvars  = "AVAL"`.
 
